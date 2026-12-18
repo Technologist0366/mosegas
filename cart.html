@@ -14,15 +14,11 @@
 <section class="wrap narrow"><h1>Your cart</h1>
 <div id="cart"></div>
 <form id="checkout" class="box">
+<h2>Delivery details</h2>
+<p>Send your order on WhatsApp and we’ll confirm delivery and payment with you.</p>
 <label>Estate<select name="estate" required></select></label>
 <label>Phone<input name="phone" type="tel" placeholder="07XX XXX XXX" pattern="[0-9+ ]{9,15}" required></label>
-<h2>Pay by M-Pesa</h2>
-<ol style="padding-left:20px"><li>Open M-Pesa, then Lipa na M-Pesa, then Pay Bill.</li>
-<li>Business number <b>247247</b>, account <b>130477</b>.</li>
-<li>Enter your cart total and your PIN.</li>
-<li>Type the code from the M-Pesa message below.</li></ol>
-<button type="button" class="btn orange" id="copy">Copy payment details</button>
-<label>M-Pesa code (leave blank if you haven’t paid)<input name="code" pattern="[A-Za-z0-9]{10}" maxlength="10" title="The 10-character code in your M-Pesa message"></label>
+<button type="button" class="btn orange" disabled>Pay with M-Pesa (coming soon)</button>
 <button class="btn">Send order on WhatsApp</button>
 </form></section>
 </main>
